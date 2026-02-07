@@ -1,0 +1,16 @@
+cloud:
+  aws:
+    credentials:
+      access-key: AKIA2Q6GEFGKDS6IXROC
+      secret-key: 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
+    region:
+      static: ap-southeast-2
+    stack:
+      auto: false
+
+application:
+  bucket:
+    name: java-spring-boot-aws-bucket
+
+server:
+  port: 9090
